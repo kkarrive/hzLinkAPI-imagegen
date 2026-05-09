@@ -1,0 +1,4 @@
+interface:
+  display_name: "hzLinkAPI Imagegen"
+  short_description: "Generate and edit images with hzLinkAPI gpt-image-2."
+  default_prompt: "Use $hzlinkapi-imagegen to generate an image, or edit an attached image, with hzLinkAPI gpt-image-2."
